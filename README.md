@@ -29,9 +29,9 @@ Ich baue **KI-Anwendungen, die echte Nutzer verwenden**, vom ersten Gespräch bi
       <code>Next.js</code> <code>TypeScript</code> <code>Convex</code> <code>Supabase</code> <code>LLM-Pipeline</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/AliMounir/ai-battler">Arena – Model selection, measured</a></h4>
-      LLMs nebeneinander testen: Streaming, Time-to-first-Token, Tokens pro Sekunde, Kosten pro Lauf und Bewertung, damit die Modellwahl gemessen statt geraten ist.<br><br>
-      <code>Next.js 16</code> <code>TypeScript</code> <code>DeepInfra</code> <code>Cloudflare</code> · <a href="https://ai-battler-two.vercel.app">Live</a>
+      <h4><a href="https://github.com/AliMounir/ersatzteil-agent">Ersatzteil-Agent</a></h4>
+      Deutschsprachiger KI-Agent für Ersatzteilanfragen eines Maschinenbauers: Tool Calling, Hybrid-RAG (BM25 + Embeddings) und Evals mit Bestehensquoten. Preise kommen nur aus dem Code, nie vom Modell.<br><br>
+      <code>TypeScript</code> <code>OpenAI Responses API</code> <code>RAG</code> <code>Evals</code>
     </td>
   </tr>
   <tr>
@@ -53,18 +53,13 @@ Ich baue **KI-Anwendungen, die echte Nutzer verwenden**, vom ersten Gespräch bi
       <code>C++</code> <code>OpenCASCADE</code> <code>CAD/STEP</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/AliMounir/emoji-generator-ai">Emoji Generator AI</a></h4>
-      Emojis aus Text erzeugen, Hintergrund entfernen, liken und herunterladen, mit Login und Galerie.<br><br>
-      <code>Next.js</code> <code>Replicate</code> <code>Clerk</code> <code>Supabase</code>
+      <h4><a href="https://github.com/AliMounir/ai-battler">Arena – Model selection, measured</a></h4>
+      LLMs nebeneinander testen: Streaming, Time-to-first-Token, Tokens pro Sekunde, Kosten pro Lauf und Bewertung, damit die Modellwahl gemessen statt geraten ist.<br><br>
+      <code>Next.js 16</code> <code>TypeScript</code> <code>DeepInfra</code> <code>Cloudflare</code> · <a href="https://ai-battler-two.vercel.app">Live</a>
     </td>
   </tr>
 </table>
 
-<!-- Sobald das Showcase-Repo veröffentlicht ist, die Karte oben rechts (Emoji Generator) ersetzen durch:
-      <h4><a href="https://github.com/AliMounir/ersatzteil-agent">Ersatzteil-Agent</a></h4>
-      Deutschsprachiger KI-Agent für Ersatzteilanfragen: Tool Calling, Hybrid-RAG (BM25 + lokale Embeddings) und Eval-Suite mit Bestehensquoten.<br><br>
-      <code>TypeScript</code> <code>Claude API</code> <code>RAG</code> <code>Evals</code>
--->
 
 ### 🧭 Wie ich baue
 
