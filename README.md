@@ -31,7 +31,7 @@ Ich baue **KI-Anwendungen, die echte Nutzer verwenden**, vom ersten Gespräch bi
     <td width="50%" valign="top">
       <h4><a href="https://github.com/AliMounir/ai-battler">Arena – Model selection, measured</a></h4>
       LLMs nebeneinander testen: Streaming, Time-to-first-Token, Tokens pro Sekunde, Kosten pro Lauf und Bewertung, damit die Modellwahl gemessen statt geraten ist.<br><br>
-      <code>Next.js 16</code> <code>TypeScript</code> <code>DeepInfra</code> <code>Cloudflare</code>
+      <code>Next.js 16</code> <code>TypeScript</code> <code>DeepInfra</code> <code>Cloudflare</code> · <a href="https://ai-battler-two.vercel.app">Live</a>
     </td>
   </tr>
   <tr>
